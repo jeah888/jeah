@@ -1,12 +1,14 @@
 
-/* ========================================
-   GENERAL PAGE STYLING
-======================================== */
+/* GENERAL SETTINGS */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -15,52 +17,6 @@ body {
     color: #382B30;
     line-height: 1.7;
 }
-
-
-/* ========================================
-   HEADER
-======================================== */
-
-header {
-    background-color: #FFFFFF;
-    text-align: center;
-    padding: 35px 20px;
-    border-bottom: 2px solid #FAD6D3;
-}
-
-header h1 {
-    color: #DB5F84;
-    font-size: 32px;
-    margin-bottom: 5px;
-}
-
-header p {
-    color: #382B30;
-    margin-bottom: 20px;
-}
-
-
-/* ========================================
-   MAIN NAVIGATION
-======================================== */
-
-nav {
-    margin-top: 15px;
-}
-
-nav a {
-    display: inline-block;
-    color: #DB5F84;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 0 12px;
-    padding: 8px 12px;
-}
-
-
-/* ========================================
-   MAIN CONTENT
-======================================== */
 
 main {
     width: 100%;
@@ -73,19 +29,19 @@ section {
     background-color: #FFFFFF;
     padding: 30px;
     margin-bottom: 25px;
-    border: 1px solid #FAD6D3;
+    border: 1px solid #FB98BD;
     border-radius: 12px;
 }
 
 section h2 {
     color: #DB5F84;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 section h3 {
     color: #F28AA1;
-    margin-top: 20px;
-    margin-bottom: 8px;
+    margin: 20px 0 8px;
 }
 
 section p {
@@ -101,33 +57,61 @@ section li {
 }
 
 
-/* ========================================
-   FOOTER
-======================================== */
+/* HEADER AND NAVIGATION */
 
-footer {
-    background-color: #FAD6D3;
+header {
+    background-color: #FFFFFF;
     text-align: center;
-    padding: 20px;
-    margin-top: 40px;
+    padding: 35px 20px;
+    border-bottom: 2px solid #FB98BD;
+}
+
+header h1 {
+    color: #DB5F84;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #382B30;
+    margin-bottom: 20px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: #382B30;
+    background-color: #FCE5EE;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    padding: 9px 16px;
+    border: 1px solid #FB98BD;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus,
+nav a:active {
+    background-color: #FB98BD;
     color: #382B30;
 }
 
 
-/* ========================================
-   HERO / WELCOME SECTION
-======================================== */
+/* WELCOME PAGE */
 
 .hero {
     min-height: 550px;
     display: flex;
-    flex-direction: row;
     justify-content: space-between;
     align-items: center;
     gap: 50px;
     padding: 60px;
     background-color: #FFFFFF;
-    background-image: none;
 }
 
 .hero-text {
@@ -136,13 +120,13 @@ footer {
 }
 
 .hero-text h1 {
-    color: #DB5F84;
+    color: #000000;
     font-size: 18px;
     margin-bottom: 20px;
 }
 
 .hero-text h2 {
-    color: #382B30;
+    color: #DB5F84;
     font-size: 42px;
     line-height: 1.2;
     margin-bottom: 20px;
@@ -151,6 +135,25 @@ footer {
 .hero-text p {
     max-width: 480px;
     margin-bottom: 18px;
+}
+
+/* Explore the Topic Button */
+
+.hero-text a {
+    display: inline-block;
+    background-color: #DB5F84;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: 1px solid #DB5F84;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.hero-text a:hover {
+    background-color: #B94B70;
+    border-color: #B94B70;
 }
 
 .hero-image {
@@ -169,11 +172,6 @@ footer {
     object-fit: contain;
 }
 
-
-/* ========================================
-   WELCOME PAGE OBJECTIVES
-======================================== */
-
 .objectives {
     max-width: 850px;
     margin: 50px auto;
@@ -183,9 +181,7 @@ footer {
 }
 
 
-/* ========================================
-   LEARNING PAGE - MAIN CONTAINER
-======================================== */
+/* LEARNING PAGE AND TOPIC NAVIGATION */
 
 .learning-page {
     width: 100%;
@@ -194,22 +190,12 @@ footer {
     padding: 0 20px;
 }
 
-
-/* ========================================
-   TOPIC CONTAINER
-======================================== */
-
 .topic-container {
     width: 100%;
     max-width: none;
     margin: 20px auto;
     padding: 0;
 }
-
-
-/* ========================================
-   TOPIC NAVIGATION
-======================================== */
 
 .topic-nav {
     position: sticky;
@@ -219,7 +205,7 @@ footer {
     background-color: #FFFFFF;
     padding: 20px;
     text-align: center;
-    border-bottom: 2px solid #FAD6D3;
+    border-bottom: 2px solid #FB98BD;
 }
 
 .topic-nav p {
@@ -233,29 +219,28 @@ footer {
     display: inline-block;
     margin: 5px;
     padding: 10px 16px;
-    background-color: #FAD6D3;
+    background-color: #FCE5EE;
     color: #382B30;
     text-decoration: none;
-    border-radius: 20px;
-    transition: 0.3s;
+    border: 1px solid #FB98BD;
+    border-radius: 8px;
+    transition: 0.3s ease;
 }
 
-.topic-nav a:hover {
-    background-color: #EFB6C5;
+.topic-nav a:hover,
+.topic-nav a:focus,
+.topic-nav a:active {
+    background-color: #FB98BD;
+    color: #382B30;
 }
-
-
-/* ========================================
-   TOPIC DISPLAY
-======================================== */
 
 .topic-display {
     width: 100%;
+    min-height: 300px;
     padding: 15px;
     margin-top: 20px;
     background-color: #FFFFFF;
     border-radius: 15px;
-    min-height: 300px;
 }
 
 .topic-content {
@@ -274,14 +259,17 @@ footer {
     padding: 30px;
 }
 
+.topic-content h2,
+.default-topic h2 {
+    text-align: center;
+}
+
 .topic-container:has(.topic-content:target) .default-topic {
     display: none;
 }
 
 
-/* ========================================
-   DIGITAL FOOTPRINT DEFINITION
-======================================== */
+/* DIGITAL FOOTPRINT DEFINITION */
 
 .definition-image {
     width: 100%;
@@ -311,6 +299,7 @@ footer {
 .definition-text h2 {
     color: #DB5F84;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 .definition-text p {
@@ -318,9 +307,7 @@ footer {
 }
 
 
-/* ========================================
-   TYPES OF DIGITAL FOOTPRINTS
-======================================== */
+/* TYPES OF DIGITAL FOOTPRINTS */
 
 .type-row {
     display: flex;
@@ -337,8 +324,7 @@ footer {
 
 .type-text h3 {
     color: #DB5F84;
-    margin-top: 0;
-    margin-bottom: 15px;
+    margin: 0 0 15px;
 }
 
 .type-text p {
@@ -370,19 +356,15 @@ footer {
 }
 
 
-/* ========================================
-   YOUR ONLINE REPUTATION
-======================================== */
+/* ONLINE REPUTATION */
 
 .reputation-layout {
     display: grid;
     grid-template-columns: 1fr 1.2fr 1fr;
     grid-template-rows: 1fr 1fr;
-
     grid-template-areas:
         "top-left illustration top-right"
         "bottom-left illustration bottom-right";
-
     gap: 25px;
     max-width: 1200px;
     margin: 45px auto;
@@ -390,19 +372,18 @@ footer {
 }
 
 .reputation-card {
+    min-height: 160px;
+    padding: 25px;
     background-color: #FFFFFF;
     border: 1px solid #E8C5CE;
     border-radius: 18px;
-    padding: 25px;
-    min-height: 160px;
     box-shadow: 0 4px 12px rgba(56, 43, 48, 0.05);
 }
 
 .reputation-card h3 {
     color: #DB5F84;
     font-size: 18px;
-    margin-top: 0;
-    margin-bottom: 10px;
+    margin: 0 0 10px;
 }
 
 .reputation-card p {
@@ -446,48 +427,40 @@ footer {
 }
 
 
-/* ========================================
-   POSSIBLE RISKS OF DIGITAL FOOTPRINTS
-======================================== */
+/* POSSIBLE RISKS */
 
 .risks-layout {
     width: 100%;
     max-width: 1200px;
+    min-width: 0;
     margin: 20px auto;
-
     display: grid;
     grid-template-columns: 0.85fr 1.15fr;
     grid-template-rows: auto 1fr;
     gap: 18px;
     align-items: stretch;
-    min-width: 0;
 }
 
 .risks-title {
     grid-column: 1 / -1;
     grid-row: 1;
-
     color: #DB5F84;
     margin: 0 0 5px;
+    text-align: center;
 }
-
-/* IMAGE PANEL */
 
 .risks-image {
     grid-column: 1;
     grid-row: 2;
-
     width: 100%;
     min-width: 0;
     min-height: 0;
     padding: 8px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     background-color: #FFFFFF;
-    border: 1px solid #E8D9DE;
+    border: 1px solid #FB98BD;
     border-radius: 18px;
 }
 
@@ -499,14 +472,10 @@ footer {
     object-fit: contain;
 }
 
-/* FOUR RISK CARDS */
-
 .risks-grid {
     grid-column: 2;
     grid-row: 2;
-
     min-width: 0;
-
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: repeat(2, minmax(160px, 1fr));
@@ -516,11 +485,9 @@ footer {
 .risk-card {
     min-width: 0;
     padding: 22px;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
-
     background-color: #F7E9EC;
     border: 1px solid #D9BEC5;
     border-radius: 16px;
@@ -530,8 +497,7 @@ footer {
     color: #A95672;
     font-size: 18px;
     line-height: 1.4;
-    margin-top: 0;
-    margin-bottom: 12px;
+    margin: 0 0 12px;
 }
 
 .risk-card p {
@@ -542,9 +508,7 @@ footer {
 }
 
 
-/* ========================================
-   MANAGEMENT TIPS
-======================================== */
+/* MANAGEMENT TIPS */
 
 #management ul {
     padding-left: 25px;
@@ -555,9 +519,18 @@ footer {
 }
 
 
-/* ========================================
-   TABLET RESPONSIVENESS
-======================================== */
+/* FOOTER */
+
+footer {
+    background-color: #FCE5EE;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #382B30;
+}
+
+
+/* TABLET */
 
 @media (max-width: 900px) {
 
@@ -570,21 +543,15 @@ footer {
         font-size: 34px;
     }
 
-    /* Online Reputation */
-
     .reputation-layout {
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto auto auto;
-
         grid-template-areas:
             "illustration illustration"
             "top-left top-right"
             "bottom-left bottom-right";
-
         gap: 15px;
     }
-
-    /* Possible Risks */
 
     .risks-layout {
         grid-template-columns: 0.8fr 1.2fr;
@@ -593,7 +560,6 @@ footer {
     }
 
     .risks-image {
-        min-height: 0;
         padding: 8px;
     }
 
@@ -614,8 +580,6 @@ footer {
         font-size: 13px;
     }
 
-    /* Definition Image */
-
     .definition-image img {
         max-width: 550px;
         height: 300px;
@@ -623,13 +587,9 @@ footer {
 }
 
 
-/* ========================================
-   MOBILE RESPONSIVENESS
-======================================== */
+/* MOBILE */
 
 @media (max-width: 700px) {
-
-    /* Welcome Page */
 
     .hero {
         flex-direction: column;
@@ -649,9 +609,6 @@ footer {
         margin-left: auto;
         margin-right: auto;
     }
-
-
-    /* Types of Digital Footprints */
 
     .type-row,
     .type-row.reverse {
@@ -687,26 +644,19 @@ footer {
         height: 170px;
     }
 
-
-    /* Online Reputation */
-
     .reputation-layout {
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto auto auto;
-
         grid-template-areas:
             "illustration illustration"
             "top-left top-right"
             "bottom-left bottom-right";
-
         gap: 12px;
         margin: 20px auto;
     }
 
     .reputation-image {
         padding: 10px;
-        justify-content: center;
-        align-items: center;
         background-color: #FFFFFF;
     }
 
@@ -732,26 +682,18 @@ footer {
         line-height: 1.6;
     }
 
-
-    /* Possible Risks - MOBILE LAYOUT */
-
     .risks-layout {
-        display: grid !important;
-
-        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
-        grid-template-rows: auto auto !important;
-
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        grid-template-rows: auto auto;
         column-gap: 10px;
         row-gap: 14px;
-
         margin: 15px auto;
         align-items: center;
     }
 
     .risks-title {
-        grid-column: 1 !important;
-        grid-row: 1 !important;
-
+        grid-column: 1;
+        grid-row: 1;
         font-size: 20px;
         line-height: 1.4;
         margin: 0;
@@ -760,39 +702,27 @@ footer {
     }
 
     .risks-image {
-        grid-column: 2 !important;
-        grid-row: 1 !important;
-
+        grid-column: 2;
+        grid-row: 1;
         width: 100%;
         min-width: 0;
         min-height: 0;
         height: auto;
         padding: 5px;
-
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        background-color: #FFFFFF;
-        border: 1px solid #E8D9DE;
         border-radius: 15px;
     }
 
     .risks-image img {
-        display: block;
         width: 100%;
         height: auto;
         max-height: none;
-        object-fit: contain;
     }
 
     .risks-grid {
-        grid-column: 1 / -1 !important;
-        grid-row: 2 !important;
-
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) !important;
-        grid-template-rows: auto !important;
+        grid-column: 1 / -1;
+        grid-row: 2;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
         gap: 12px;
     }
 
@@ -804,7 +734,6 @@ footer {
 
     .risk-card h3 {
         font-size: 16px;
-        margin-top: 0;
         margin-bottom: 8px;
     }
 
@@ -813,12 +742,8 @@ footer {
         line-height: 1.6;
     }
 
-
-    /* Definition Image */
-
     .definition-image {
         margin-bottom: 20px;
-        background-color: #FFFFFF;
     }
 
     .definition-image img {
@@ -838,9 +763,7 @@ footer {
 }
 
 
-/* ========================================
-   SMALL MOBILE SCREENS
-======================================== */
+/* SMALL MOBILE */
 
 @media (max-width: 600px) {
 
@@ -853,14 +776,10 @@ footer {
     }
 
     nav a {
-        display: inline-block;
         margin: 5px;
-        padding: 7px 9px;
+        padding: 7px 11px;
         font-size: 14px;
     }
-
-
-    /* Welcome Page */
 
     main:not(.learning-page) {
         padding: 0 12px;
@@ -871,13 +790,27 @@ footer {
         padding: 16px;
     }
 
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 16px;
+    }
+
+    .hero-text h2 {
+        font-size: 29px;
+    }
+
+    .hero-text a {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
     .objectives {
         padding: 25px 18px;
         margin: 30px auto;
     }
-
-
-    /* Learning Page */
 
     .learning-page {
         width: 100%;
@@ -913,11 +846,8 @@ footer {
         padding: 16px 12px;
     }
 
-
-    /* Possible Risks - Smaller Phones */
-
     .risks-layout {
-        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
         column-gap: 8px;
         row-gap: 12px;
     }
@@ -928,11 +858,6 @@ footer {
 
     .risks-image {
         padding: 5px;
-    }
-
-    .risks-image img {
-        width: 100%;
-        max-height: none;
     }
 
     .risk-card {
