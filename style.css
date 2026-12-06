@@ -1,5 +1,7 @@
 
-/* GENERAL */
+/* ========================================
+   GENERAL SETTINGS
+======================================== */
 
 :root {
     --pink: #DB5F84;
@@ -66,7 +68,9 @@ section li {
 }
 
 
-/* HEADER AND NAVIGATION */
+/* ========================================
+   HEADER AND NAVIGATION
+======================================== */
 
 header {
     background: var(--white);
@@ -76,7 +80,7 @@ header {
 }
 
 header h1 {
-    color: var(--pink);
+    color: var(--border-pink);
     font-size: 32px;
     margin-bottom: 5px;
 }
@@ -123,7 +127,9 @@ nav a:active,
 }
 
 
-/* WELCOME PAGE */
+/* ========================================
+   WELCOME PAGE
+======================================== */
 
 .hero {
     min-height: 550px;
@@ -201,7 +207,9 @@ nav a:active,
 }
 
 
-/* LEARNING PAGE */
+/* ========================================
+   LEARNING PAGE
+======================================== */
 
 .learning-page {
     width: 100%;
@@ -272,7 +280,8 @@ nav a:active,
     display: none;
 }
 
-/* Selected title boxes */
+
+/* SECTION TITLE BOXES */
 
 .default-topic > h2,
 .definition-text > h2,
@@ -286,7 +295,23 @@ nav a:active,
 }
 
 
-/* DEFINITION */
+/* ========================================
+   IN-TEXT CITATIONS
+======================================== */
+
+.citation {
+    color: var(--pink);
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: -8px;
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+
+/* ========================================
+   DIGITAL FOOTPRINT DEFINITION
+======================================== */
 
 .definition-image {
     width: 100%;
@@ -322,7 +347,9 @@ nav a:active,
 }
 
 
-/* TYPES OF DIGITAL FOOTPRINTS */
+/* ========================================
+   TYPES OF DIGITAL FOOTPRINTS
+======================================== */
 
 .type-row {
     display: flex;
@@ -371,14 +398,16 @@ nav a:active,
 }
 
 
-/* ONLINE REPUTATION */
+/* ========================================
+   ONLINE REPUTATION
+======================================== */
 
 #reputation > h2,
 .risks-title,
 .management-title {
     color: var(--white);
     background: var(--border-pink);
-    border: 1px solid var(--light-pink);
+    border: 1px solid var(--pink);
     border-radius: 12px;
     padding: 12px;
     text-align: center;
@@ -416,7 +445,13 @@ nav a:active,
     color: var(--text);
     font-size: 14px;
     line-height: 1.7;
-    margin: 0;
+    margin-bottom: 12px;
+}
+
+.reputation-card .citation {
+    color: var(--pink);
+    margin-bottom: 0;
+    font-size: 12px;
 }
 
 .top-left {
@@ -454,7 +489,9 @@ nav a:active,
 }
 
 
-/* POSSIBLE RISKS AND MANAGEMENT TIPS */
+/* ========================================
+   POSSIBLE RISKS AND MANAGEMENT TIPS
+======================================== */
 
 .risks-layout,
 .management-layout {
@@ -540,7 +577,17 @@ nav a:active,
     color: var(--text);
     font-size: 14px;
     line-height: 1.7;
-    margin: 0;
+    margin-bottom: 12px;
+}
+
+.risk-card .citation,
+.management-card .citation {
+    color: var(--pink);
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: -8px;
+    margin-bottom: 12px;
+    font-weight: normal;
 }
 
 
@@ -562,7 +609,67 @@ nav a:active,
 }
 
 
-/* FOOTER */
+/* ========================================
+   REFERENCES SECTION
+======================================== */
+
+.references-section {
+    width: 100%;
+    margin: 35px auto 20px;
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--pink);
+    border-radius: 12px;
+}
+
+.references-title {
+    width: 100%;
+    color: var(--white);
+    background: var(--border-pink);
+    border: 1px solid var(--pink);
+    border-radius: 10px;
+    padding: 13px 18px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.references-box {
+    width: 100%;
+    padding: 25px 30px;
+    background: var(--light-pink);
+    border: 1px solid var(--border-pink);
+    border-radius: 10px;
+}
+
+.reference-item {
+    padding-left: 30px;
+    text-indent: -30px;
+    margin-bottom: 18px;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.reference-item:last-child {
+    margin-bottom: 0;
+}
+
+.reference-item a {
+    color: var(--dark-pink);
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.reference-item a:hover,
+.reference-item a:focus {
+    color: var(--pink);
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
 
 footer {
     background: var(--light-pink);
@@ -574,9 +681,12 @@ footer {
 }
 
 
-/* TABLET */
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
 
 @media (max-width: 900px) {
+
     .hero {
         gap: 30px;
         padding: 40px;
@@ -629,9 +739,12 @@ footer {
 }
 
 
-/* MOBILE */
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
 
 @media (max-width: 700px) {
+
     .hero {
         flex-direction: column;
         padding: 35px 20px;
@@ -809,12 +922,39 @@ footer {
         font-size: 14px;
         line-height: 1.7;
     }
+
+    /* REFERENCES */
+
+    .references-section {
+        padding: 15px;
+        margin-top: 25px;
+    }
+
+    .references-title {
+        font-size: 20px;
+        padding: 11px;
+    }
+
+    .references-box {
+        padding: 18px 14px;
+    }
+
+    .reference-item {
+        padding-left: 22px;
+        text-indent: -22px;
+        font-size: 12px;
+        line-height: 1.7;
+        margin-bottom: 16px;
+    }
 }
 
 
-/* SMALL MOBILE */
+/* ========================================
+   SMALL MOBILE
+======================================== */
 
 @media (max-width: 600px) {
+
     header {
         padding: 25px 15px;
     }
