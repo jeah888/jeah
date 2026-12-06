@@ -1,5 +1,5 @@
 
-/* 1. GENERAL */
+/* GENERAL */
 
 :root {
     --pink: #DB5F84;
@@ -66,7 +66,7 @@ section li {
 }
 
 
-/* 2. HEADER AND NAVIGATION */
+/* HEADER AND NAVIGATION */
 
 header {
     background: var(--white);
@@ -123,7 +123,7 @@ nav a:active,
 }
 
 
-/* 3. WELCOME PAGE */
+/* WELCOME PAGE */
 
 .hero {
     min-height: 550px;
@@ -201,7 +201,7 @@ nav a:active,
 }
 
 
-/* 4. LEARNING PAGE */
+/* LEARNING PAGE */
 
 .learning-page {
     width: 100%;
@@ -272,8 +272,21 @@ nav a:active,
     display: none;
 }
 
+/* Selected title boxes */
 
-/* 5. DEFINITION */
+.default-topic > h2,
+.definition-text > h2,
+#types > h2 {
+    color: var(--white);
+    background: var(--border-pink);
+    border: 1px solid var(--dark-pink);
+    border-radius: 12px;
+    padding: 12px 18px;
+    text-align: center;
+}
+
+
+/* DEFINITION */
 
 .definition-image {
     width: 100%;
@@ -301,8 +314,6 @@ nav a:active,
 }
 
 .definition-text h2 {
-    color: var(--pink);
-    text-align: center;
     margin-bottom: 15px;
 }
 
@@ -311,7 +322,7 @@ nav a:active,
 }
 
 
-/* 6. TYPES OF DIGITAL FOOTPRINTS */
+/* TYPES OF DIGITAL FOOTPRINTS */
 
 .type-row {
     display: flex;
@@ -360,7 +371,7 @@ nav a:active,
 }
 
 
-/* 7. ONLINE REPUTATION */
+/* ONLINE REPUTATION */
 
 #reputation > h2,
 .risks-title,
@@ -443,7 +454,7 @@ nav a:active,
 }
 
 
-/* 8. POSSIBLE RISKS AND MANAGEMENT TIPS */
+/* POSSIBLE RISKS AND MANAGEMENT TIPS */
 
 .risks-layout,
 .management-layout {
@@ -511,7 +522,7 @@ nav a:active,
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: #F7E9EC;
+    background: var(--light-pink);
     border: 1px solid var(--border-pink);
     border-radius: 16px;
 }
@@ -533,7 +544,7 @@ nav a:active,
 }
 
 
-/* 9. MANAGEMENT TIPS LAYOUT */
+/* MANAGEMENT TIPS LAYOUT */
 
 .management-layout {
     grid-template-columns: 1.15fr 0.85fr;
@@ -551,7 +562,7 @@ nav a:active,
 }
 
 
-/* 10. FOOTER */
+/* FOOTER */
 
 footer {
     background: var(--light-pink);
@@ -563,7 +574,7 @@ footer {
 }
 
 
-/* 11. TABLET */
+/* TABLET */
 
 @media (max-width: 900px) {
     .hero {
@@ -618,7 +629,7 @@ footer {
 }
 
 
-/* 12. MOBILE */
+/* MOBILE */
 
 @media (max-width: 700px) {
     .hero {
@@ -801,7 +812,7 @@ footer {
 }
 
 
-/* 13. SMALL MOBILE */
+/* SMALL MOBILE */
 
 @media (max-width: 600px) {
     header {
@@ -881,6 +892,13 @@ footer {
     .topic-content,
     .default-topic {
         padding: 16px 12px;
+    }
+
+    .default-topic > h2,
+    .definition-text > h2,
+    #types > h2 {
+        padding: 10px;
+        font-size: 19px;
     }
 
     .risks-layout,
