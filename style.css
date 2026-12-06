@@ -49,6 +49,7 @@ nav {
 }
 
 nav a {
+    display: inline-block;
     color: #DB5F84;
     text-decoration: none;
     font-weight: bold;
@@ -157,9 +158,11 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #FFFFFF;
 }
 
 .hero-image img {
+    display: block;
     width: 100%;
     max-width: 480px;
     height: auto;
@@ -237,6 +240,10 @@ footer {
     transition: 0.3s;
 }
 
+.topic-nav a:hover {
+    background-color: #EFB6C5;
+}
+
 
 /* ========================================
    TOPIC DISPLAY
@@ -273,6 +280,45 @@ footer {
 
 
 /* ========================================
+   DIGITAL FOOTPRINT DEFINITION
+======================================== */
+
+.definition-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    background-color: #FFFFFF;
+}
+
+.definition-image img {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 350px;
+    object-fit: contain;
+    border-radius: 18px;
+}
+
+.definition-text {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.definition-text h2 {
+    color: #DB5F84;
+    margin-bottom: 15px;
+}
+
+.definition-text p {
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
    TYPES OF DIGITAL FOOTPRINTS
 ======================================== */
 
@@ -291,6 +337,7 @@ footer {
 
 .type-text h3 {
     color: #DB5F84;
+    margin-top: 0;
     margin-bottom: 15px;
 }
 
@@ -315,15 +362,11 @@ footer {
 }
 
 .type-image img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
     object-position: center;
-    display: block;
-}
-
-.type-row.reverse {
-    flex-direction: row;
 }
 
 
@@ -358,6 +401,7 @@ footer {
 .reputation-card h3 {
     color: #DB5F84;
     font-size: 18px;
+    margin-top: 0;
     margin-bottom: 10px;
 }
 
@@ -390,13 +434,123 @@ footer {
     align-items: center;
     width: 100%;
     height: 100%;
+    background-color: #FFFFFF;
 }
 
 .reputation-image img {
+    display: block;
     width: 100%;
     max-width: 350px;
     height: auto;
     object-fit: contain;
+}
+
+
+/* ========================================
+   POSSIBLE RISKS OF DIGITAL FOOTPRINTS
+======================================== */
+
+.risks-layout {
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    grid-template-areas:
+        "title title"
+        "image cards";
+
+    gap: 18px;
+    align-items: stretch;
+    min-width: 0;
+}
+
+.risks-title {
+    grid-area: title;
+    color: #DB5F84;
+    margin: 0 0 5px;
+}
+
+/* IMAGE AREA - ALWAYS WHITE */
+
+.risks-image {
+    grid-area: image;
+    width: 100%;
+    min-width: 0;
+    min-height: 350px;
+    padding: 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #FFFFFF;
+    border: 1px solid #E8D9DE;
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.risks-image img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    max-height: 350px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* FOUR RISK CARDS */
+
+.risks-grid {
+    grid-area: cards;
+    min-width: 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(160px, 1fr));
+    gap: 14px;
+}
+
+.risk-card {
+    min-width: 0;
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background-color: #F7E9EC;
+    border: 1px solid #D9BEC5;
+    border-radius: 16px;
+}
+
+.risk-card h3 {
+    color: #A95672;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.risk-card p {
+    color: #382B30;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* ========================================
+   MANAGEMENT TIPS
+======================================== */
+
+#management ul {
+    padding-left: 25px;
+}
+
+#management li {
+    margin-bottom: 12px;
 }
 
 
@@ -415,6 +569,8 @@ footer {
         font-size: 34px;
     }
 
+    /* Online Reputation */
+
     .reputation-layout {
         grid-template-columns: 1fr 1fr;
         grid-template-rows: auto auto auto;
@@ -423,8 +579,45 @@ footer {
             "illustration illustration"
             "top-left top-right"
             "bottom-left bottom-right";
+
+        gap: 15px;
     }
 
+    /* Possible Risks */
+
+    .risks-layout {
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 12px;
+    }
+
+    .risks-image {
+        min-height: 320px;
+        padding: 15px;
+    }
+
+    .risks-grid {
+        grid-template-rows: repeat(2, minmax(145px, 1fr));
+        gap: 10px;
+    }
+
+    .risk-card {
+        padding: 16px;
+    }
+
+    .risk-card h3 {
+        font-size: 16px;
+    }
+
+    .risk-card p {
+        font-size: 13px;
+    }
+
+    /* Definition Image */
+
+    .definition-image img {
+        max-width: 550px;
+        height: 300px;
+    }
 }
 
 
@@ -512,6 +705,7 @@ footer {
         padding: 10px;
         justify-content: center;
         align-items: center;
+        background-color: #FFFFFF;
     }
 
     .reputation-image img {
@@ -536,6 +730,90 @@ footer {
         line-height: 1.6;
     }
 
+
+    /* Possible Risks - Mobile Layout */
+
+    .risks-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+
+        grid-template-areas:
+            "title image"
+            "cards cards";
+
+        gap: 14px;
+        margin: 15px auto;
+        align-items: center;
+    }
+
+    .risks-title {
+        font-size: 20px;
+        line-height: 1.4;
+        margin: 0;
+        overflow-wrap: break-word;
+    }
+
+    .risks-image {
+        width: 100%;
+        min-width: 0;
+        min-height: 150px;
+        height: 150px;
+        padding: 8px;
+
+        background-color: #FFFFFF;
+        border: 1px solid #E8D9DE;
+        border-radius: 15px;
+    }
+
+    .risks-image img {
+        width: 100%;
+        height: 100%;
+        max-height: 135px;
+        object-fit: contain;
+    }
+
+    .risks-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 12px;
+    }
+
+    .risk-card {
+        min-height: 120px;
+        padding: 18px;
+    }
+
+    .risk-card h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .risk-card p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+
+    /* Definition Image */
+
+    .definition-image {
+        margin-bottom: 20px;
+        background-color: #FFFFFF;
+    }
+
+    .definition-image img {
+        width: 100%;
+        height: auto;
+        max-height: 240px;
+    }
+
+    .definition-text h2 {
+        font-size: 21px;
+    }
+
+    .definition-text p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
 }
 
 
@@ -545,6 +823,10 @@ footer {
 
 @media (max-width: 600px) {
 
+    header {
+        padding: 25px 15px;
+    }
+
     header h1 {
         font-size: 25px;
     }
@@ -552,7 +834,10 @@ footer {
     nav a {
         display: inline-block;
         margin: 5px;
+        padding: 7px 9px;
+        font-size: 14px;
     }
+
 
     /* Welcome Page */
 
@@ -588,6 +873,10 @@ footer {
         padding: 12px 5px;
     }
 
+    .topic-nav p {
+        font-size: 13px;
+    }
+
     .topic-nav a {
         font-size: 13px;
         padding: 8px 12px;
@@ -603,234 +892,38 @@ footer {
         padding: 16px 12px;
     }
 
-}
 
-/* ========================================
-   DIGITAL FOOTPRINT DEFINITION
-======================================== */
-
-.definition-image {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 30px;
-}
-
-.definition-image img {
-    display: block;
-    width: 100%;
-    max-width: 650px;
-    height: 350px;
-    object-fit: contain;
-    border-radius: 18px;
-}
-
-.definition-text {
-    width: 100%;
-    max-width: 900px;
-    margin: 0 auto;
-    text-align: left;
-}
-
-.definition-text h2 {
-    color: #DB5F84;
-    margin-bottom: 15px;
-}
-
-.definition-text p {
-    margin-bottom: 15px;
-}
-
-/* TABLET */
-@media (max-width: 900px) {
-    .definition-image img {
-        max-width: 550px;
-        height: 300px;
-    }
-}
-
-/* MOBILE */
-@media (max-width: 600px) {
-    .definition-image {
-        margin-bottom: 20px;
-    }
-
-    .definition-image img {
-        width: 100%;
-        height: auto;
-        max-height: 240px;
-    }
-
-    .definition-text h2 {
-        font-size: 21px;
-    }
-
-    .definition-text p {
-        font-size: 14px;
-        line-height: 1.7;
-    }
-}
-
-
-/* ========================================
-   POSSIBLE RISKS SECTION
-======================================== */
-
-.risks-layout {
-    width: 100%;
-    max-width: 1200px;
-    margin: 20px auto;
-    display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    gap: 18px;
-    align-items: stretch;
-}
-
-/* LEFT IMAGE PANEL */
-
-.risks-image {
-    background-color: #D6AAB8;
-    border-radius: 18px;
-    border: 1px solid #D9BEC5;
-    min-height: 350px;
-    padding: 25px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.risks-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    max-height: 350px;
-    object-fit: contain;
-}
-
-/* RIGHT SIDE: FOUR CARDS */
-
-.risks-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(2, minmax(160px, 1fr));
-    gap: 14px;
-    min-width: 0;
-}
-
-.risk-card {
-    background-color: #F7E9EC;
-    border: 1px solid #D9BEC5;
-    border-radius: 16px;
-    padding: 22px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-width: 0;
-}
-
-.risk-card h3 {
-    color: #A95672;
-    font-size: 18px;
-    margin-bottom: 12px;
-    line-height: 1.4;
-}
-
-.risk-card p {
-    color: #382B30;
-    font-size: 14px;
-    line-height: 1.7;
-    margin: 0;
-}
-
-
-/* ========================================
-   TABLET RESPONSIVENESS
-======================================== */
-
-@media (max-width: 900px) {
+    /* Possible Risks - Smaller Phones */
 
     .risks-layout {
-        grid-template-columns: 0.8fr 1.2fr;
-        gap: 12px;
+        column-gap: 10px;
+        row-gap: 12px;
+    }
+
+    .risks-title {
+        font-size: 18px;
     }
 
     .risks-image {
-        min-height: 320px;
-        padding: 15px;
+        min-height: 125px;
+        height: 125px;
+        padding: 6px;
     }
 
-    .risks-grid {
-        grid-template-rows: repeat(2, minmax(145px, 1fr));
-        gap: 10px;
+    .risks-image img {
+        max-height: 115px;
     }
 
     .risk-card {
-        padding: 16px;
+        min-height: 110px;
+        padding: 15px;
     }
 
     .risk-card h3 {
-        font-size: 16px;
+        font-size: 15px;
     }
 
     .risk-card p {
         font-size: 13px;
     }
-}
-
-
-/* ========================================
-   MOBILE RESPONSIVENESS
-======================================== */
-
-@media (max-width: 600px) {
-
-    .risks-layout {
-        grid-template-columns: 1fr;
-        gap: 14px;
-        margin: 15px auto;
-    }
-
-    .risks-image {
-    background-color: #FFFFFF;
-    border-radius: 18px;
-    border: 1px solid #E8D9DE;
-    min-height: 350px;
-    padding: 25px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-    .risks-image img {
-        max-height: 210px;
-    }
-
-    .risks-grid {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto;
-        gap: 12px;
-    }
-
-    .risk-card {
-        min-height: 130px;
-        padding: 18px;
-    }
-
-    .risk-card h3 {
-        font-size: 16px;
-    }
-
-    .risk-card p {
-        font-size: 14px;
-    }
-}
-
-/* FORCE IMAGE AREA TO HAVE WHITE BACKGROUND */
-
-.risks-image {
-    background: #FFFFFF !important;
-    background-color: #FFFFFF !important;
 }
