@@ -471,7 +471,7 @@ footer {
     margin: 0 0 5px;
 }
 
-/* IMAGE AREA - ALWAYS WHITE */
+/* IMAGE PANEL */
 
 .risks-image {
     grid-column: 1;
@@ -479,8 +479,8 @@ footer {
 
     width: 100%;
     min-width: 0;
-    min-height: 350px;
-    padding: 25px;
+    min-height: 0;
+    padding: 8px;
 
     display: flex;
     align-items: center;
@@ -489,14 +489,12 @@ footer {
     background-color: #FFFFFF;
     border: 1px solid #E8D9DE;
     border-radius: 18px;
-    overflow: hidden;
 }
 
 .risks-image img {
     display: block;
     width: 100%;
     max-width: 100%;
-    max-height: 350px;
     height: auto;
     object-fit: contain;
 }
@@ -595,8 +593,8 @@ footer {
     }
 
     .risks-image {
-        min-height: 320px;
-        padding: 15px;
+        min-height: 0;
+        padding: 8px;
     }
 
     .risks-grid {
@@ -740,10 +738,10 @@ footer {
     .risks-layout {
         display: grid !important;
 
-        grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr) !important;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
         grid-template-rows: auto auto !important;
 
-        column-gap: 12px;
+        column-gap: 10px;
         row-gap: 14px;
 
         margin: 15px auto;
@@ -767,9 +765,9 @@ footer {
 
         width: 100%;
         min-width: 0;
-        min-height: 150px;
-        height: 150px;
-        padding: 8px;
+        min-height: 0;
+        height: auto;
+        padding: 5px;
 
         display: flex;
         align-items: center;
@@ -783,8 +781,8 @@ footer {
     .risks-image img {
         display: block;
         width: 100%;
-        height: 100%;
-        max-height: 135px;
+        height: auto;
+        max-height: none;
         object-fit: contain;
     }
 
@@ -919,8 +917,8 @@ footer {
     /* Possible Risks - Smaller Phones */
 
     .risks-layout {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr) !important;
-        column-gap: 10px;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) !important;
+        column-gap: 8px;
         row-gap: 12px;
     }
 
@@ -929,13 +927,12 @@ footer {
     }
 
     .risks-image {
-        min-height: 125px;
-        height: 125px;
-        padding: 6px;
+        padding: 5px;
     }
 
     .risks-image img {
-        max-height: 115px;
+        width: 100%;
+        max-height: none;
     }
 
     .risk-card {
