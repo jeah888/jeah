@@ -1,7 +1,5 @@
 
-/* ========================================
-   1. GENERAL SETTINGS
-======================================== */
+/* 1. GENERAL */
 
 :root {
     --pink: #DB5F84;
@@ -24,7 +22,7 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: var(--white);
+    background: var(--white);
     color: var(--text);
     line-height: 1.7;
 }
@@ -37,7 +35,7 @@ main {
 }
 
 section {
-    background-color: var(--white);
+    background: var(--white);
     padding: 30px;
     margin-bottom: 25px;
     border: 1px solid var(--border-pink);
@@ -51,7 +49,7 @@ section h2 {
 }
 
 section h3 {
-    color: #F28AA1;
+    color: var(--pink);
     margin: 20px 0 8px;
 }
 
@@ -68,12 +66,10 @@ section li {
 }
 
 
-/* ========================================
-   2. HEADER AND NAVIGATION
-======================================== */
+/* 2. HEADER AND NAVIGATION */
 
 header {
-    background-color: var(--white);
+    background: var(--white);
     text-align: center;
     padding: 35px 20px;
     border-bottom: 2px solid var(--border-pink);
@@ -93,35 +89,41 @@ nav {
     margin-top: 15px;
 }
 
-nav a {
+nav a,
+.topic-nav a {
     display: inline-block;
     color: var(--text);
-    background-color: var(--light-pink);
+    background: var(--light-pink);
     text-decoration: none;
-    font-weight: bold;
-    margin: 5px;
-    padding: 9px 16px;
     border: 1px solid var(--border-pink);
     border-radius: 8px;
     transition: background-color 0.3s ease;
     -webkit-tap-highlight-color: transparent;
 }
 
-nav a:visited {
+nav a {
+    font-weight: bold;
+    margin: 5px;
+    padding: 9px 16px;
+}
+
+nav a:visited,
+.topic-nav a:visited {
     color: var(--text);
 }
 
 nav a:hover,
 nav a:focus,
-nav a:active {
-    background-color: var(--border-pink);
+nav a:active,
+.topic-nav a:hover,
+.topic-nav a:focus,
+.topic-nav a:active {
+    background: var(--border-pink);
     color: var(--text);
 }
 
 
-/* ========================================
-   3. WELCOME PAGE
-======================================== */
+/* 3. WELCOME PAGE */
 
 .hero {
     min-height: 550px;
@@ -130,7 +132,7 @@ nav a:active {
     align-items: center;
     gap: 50px;
     padding: 60px;
-    background-color: var(--white);
+    background: var(--white);
 }
 
 .hero-text {
@@ -158,7 +160,7 @@ nav a:active {
 
 .hero-text a {
     display: inline-block;
-    background-color: var(--pink);
+    background: var(--pink);
     color: var(--white);
     text-decoration: none;
     font-weight: bold;
@@ -170,7 +172,7 @@ nav a:active {
 
 .hero-text a:hover,
 .hero-text a:focus {
-    background-color: var(--dark-pink);
+    background: var(--dark-pink);
     border-color: var(--dark-pink);
 }
 
@@ -179,7 +181,7 @@ nav a:active {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: var(--white);
+    background: var(--white);
 }
 
 .hero-image img {
@@ -194,14 +196,12 @@ nav a:active {
     max-width: 850px;
     margin: 50px auto;
     padding: 40px;
-    background-color: var(--white);
+    background: var(--white);
     border-radius: 15px;
 }
 
 
-/* ========================================
-   4. LEARNING PAGE AND TOPIC NAVIGATION
-======================================== */
+/* 4. LEARNING PAGE */
 
 .learning-page {
     width: 100%;
@@ -213,7 +213,6 @@ nav a:active {
 .topic-container {
     width: 100%;
     margin: 20px auto;
-    padding: 0;
 }
 
 .topic-nav {
@@ -221,7 +220,7 @@ nav a:active {
     top: 0;
     z-index: 10;
     width: 100%;
-    background-color: var(--white);
+    background: var(--white);
     padding: 20px;
     text-align: center;
     border-bottom: 2px solid var(--border-pink);
@@ -235,27 +234,8 @@ nav a:active {
 }
 
 .topic-nav a {
-    display: inline-block;
     margin: 5px;
     padding: 10px 16px;
-    background-color: var(--light-pink);
-    color: var(--text);
-    text-decoration: none;
-    border: 1px solid var(--border-pink);
-    border-radius: 8px;
-    transition: background-color 0.3s ease;
-    -webkit-tap-highlight-color: transparent;
-}
-
-.topic-nav a:visited {
-    color: var(--text);
-}
-
-.topic-nav a:hover,
-.topic-nav a:focus,
-.topic-nav a:active {
-    background-color: var(--border-pink);
-    color: var(--text);
 }
 
 .topic-display {
@@ -263,7 +243,7 @@ nav a:active {
     min-height: 300px;
     padding: 15px;
     margin-top: 20px;
-    background-color: var(--white);
+    background: var(--white);
     border-radius: 15px;
 }
 
@@ -293,9 +273,7 @@ nav a:active {
 }
 
 
-/* ========================================
-   5. DIGITAL FOOTPRINT DEFINITION
-======================================== */
+/* 5. DEFINITION */
 
 .definition-image {
     width: 100%;
@@ -303,7 +281,7 @@ nav a:active {
     justify-content: center;
     align-items: center;
     margin-bottom: 30px;
-    background-color: var(--white);
+    background: var(--white);
 }
 
 .definition-image img {
@@ -333,9 +311,7 @@ nav a:active {
 }
 
 
-/* ========================================
-   6. TYPES OF DIGITAL FOOTPRINTS
-======================================== */
+/* 6. TYPES OF DIGITAL FOOTPRINTS */
 
 .type-row {
     display: flex;
@@ -371,7 +347,7 @@ nav a:active {
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    background-color: var(--white);
+    background: var(--white);
     border-radius: 15px;
 }
 
@@ -384,9 +360,18 @@ nav a:active {
 }
 
 
-/* ========================================
-   7. ONLINE REPUTATION
-======================================== */
+/* 7. ONLINE REPUTATION */
+
+#reputation > h2,
+.risks-title,
+.management-title {
+    color: var(--white);
+    background: var(--border-pink);
+    border: 1px solid var(--light-pink);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
 
 .reputation-layout {
     display: grid;
@@ -404,14 +389,14 @@ nav a:active {
 .reputation-card {
     min-height: 160px;
     padding: 25px;
-    background-color: var(--white);
-    border: 1px solid #E8C5CE;
+    background: var(--light-pink);
+    border: 1px solid var(--border-pink);
     border-radius: 18px;
     box-shadow: 0 4px 12px rgba(56, 43, 48, 0.05);
 }
 
 .reputation-card h3 {
-    color: var(--pink);
+    color: var(--border-pink);
     font-size: 18px;
     margin: 0 0 10px;
 }
@@ -420,6 +405,7 @@ nav a:active {
     color: var(--text);
     font-size: 14px;
     line-height: 1.7;
+    margin: 0;
 }
 
 .top-left {
@@ -445,7 +431,7 @@ nav a:active {
     align-items: center;
     width: 100%;
     height: 100%;
-    background-color: var(--white);
+    background: var(--white);
 }
 
 .reputation-image img {
@@ -457,11 +443,10 @@ nav a:active {
 }
 
 
-/* ========================================
-   8. POSSIBLE RISKS
-======================================== */
+/* 8. POSSIBLE RISKS AND MANAGEMENT TIPS */
 
-.risks-layout {
+.risks-layout,
+.management-layout {
     width: 100%;
     max-width: 1200px;
     min-width: 0;
@@ -473,17 +458,15 @@ nav a:active {
     align-items: stretch;
 }
 
-.risks-title {
+.risks-title,
+.management-title {
     grid-column: 1 / -1;
     grid-row: 1;
-    color: var(--pink);
     margin: 0 0 5px;
-    text-align: center;
 }
 
-.risks-image {
-    grid-column: 1;
-    grid-row: 2;
+.risks-image,
+.management-image {
     width: 100%;
     min-width: 0;
     min-height: 0;
@@ -491,12 +474,18 @@ nav a:active {
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--white);
+    background: var(--white);
     border: 1px solid var(--border-pink);
     border-radius: 18px;
 }
 
-.risks-image img {
+.risks-image {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.risks-image img,
+.management-image img {
     display: block;
     width: 100%;
     max-width: 100%;
@@ -504,7 +493,8 @@ nav a:active {
     object-fit: contain;
 }
 
-.risks-grid {
+.risks-grid,
+.management-grid {
     grid-column: 2;
     grid-row: 2;
     min-width: 0;
@@ -514,25 +504,28 @@ nav a:active {
     gap: 14px;
 }
 
-.risk-card {
+.risk-card,
+.management-card {
     min-width: 0;
     padding: 22px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: #F7E9EC;
-    border: 1px solid #D9BEC5;
+    background: #F7E9EC;
+    border: 1px solid var(--border-pink);
     border-radius: 16px;
 }
 
-.risk-card h3 {
-    color: #A95672;
+.risk-card h3,
+.management-card h3 {
+    color: var(--border-pink);
     font-size: 18px;
     line-height: 1.4;
     margin: 0 0 12px;
 }
 
-.risk-card p {
+.risk-card p,
+.management-card p {
     color: var(--text);
     font-size: 14px;
     line-height: 1.7;
@@ -540,38 +533,39 @@ nav a:active {
 }
 
 
-/* ========================================
-   9. MANAGEMENT TIPS
-======================================== */
+/* 9. MANAGEMENT TIPS LAYOUT */
 
-#management ul {
-    padding-left: 25px;
+.management-layout {
+    grid-template-columns: 1.15fr 0.85fr;
 }
 
-#management li {
-    margin-bottom: 12px;
+.management-grid {
+    grid-column: 1;
+    grid-row: 2;
+    grid-template-rows: repeat(3, minmax(140px, 1fr));
+}
+
+.management-image {
+    grid-column: 2;
+    grid-row: 2;
 }
 
 
-/* ========================================
-   10. FOOTER
-======================================== */
+/* 10. FOOTER */
 
 footer {
-    background-color: var(--light-pink);
+    background: var(--light-pink);
     text-align: center;
     padding: 20px;
     margin-top: 40px;
     color: var(--text);
+    border-top: 1px solid var(--border-pink);
 }
 
 
-/* ========================================
-   11. TABLET
-======================================== */
+/* 11. TABLET */
 
 @media (max-width: 900px) {
-
     .hero {
         gap: 30px;
         padding: 40px;
@@ -591,26 +585,29 @@ footer {
         gap: 15px;
     }
 
-    .risks-layout {
-        grid-template-columns: 0.8fr 1.2fr;
-        grid-template-rows: auto 1fr;
+    .risks-layout,
+    .management-layout {
         gap: 12px;
     }
 
-    .risks-grid {
+    .risks-grid,
+    .management-grid {
         grid-template-rows: repeat(2, minmax(145px, 1fr));
         gap: 10px;
     }
 
-    .risk-card {
+    .risk-card,
+    .management-card {
         padding: 16px;
     }
 
-    .risk-card h3 {
+    .risk-card h3,
+    .management-card h3 {
         font-size: 16px;
     }
 
-    .risk-card p {
+    .risk-card p,
+    .management-card p {
         font-size: 13px;
     }
 
@@ -621,12 +618,9 @@ footer {
 }
 
 
-/* ========================================
-   12. MOBILE
-======================================== */
+/* 12. MOBILE */
 
 @media (max-width: 700px) {
-
     .hero {
         flex-direction: column;
         padding: 35px 20px;
@@ -692,7 +686,7 @@ footer {
 
     .reputation-image {
         padding: 10px;
-        background-color: var(--white);
+        background: var(--white);
     }
 
     .reputation-image img {
@@ -717,7 +711,8 @@ footer {
         line-height: 1.6;
     }
 
-    .risks-layout {
+    .risks-layout,
+    .management-layout {
         grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
         grid-template-rows: auto auto;
         column-gap: 10px;
@@ -726,17 +721,20 @@ footer {
         align-items: center;
     }
 
-    .risks-title {
+    .risks-title,
+    .management-title {
         grid-column: 1;
         grid-row: 1;
         font-size: 20px;
         line-height: 1.4;
+        padding: 10px;
         margin: 0;
         overflow-wrap: break-word;
         min-width: 0;
     }
 
-    .risks-image {
+    .risks-image,
+    .management-image {
         grid-column: 2;
         grid-row: 1;
         width: 100%;
@@ -747,13 +745,15 @@ footer {
         border-radius: 15px;
     }
 
-    .risks-image img {
+    .risks-image img,
+    .management-image img {
         width: 100%;
         height: auto;
         max-height: none;
     }
 
-    .risks-grid {
+    .risks-grid,
+    .management-grid {
         grid-column: 1 / -1;
         grid-row: 2;
         grid-template-columns: minmax(0, 1fr);
@@ -761,18 +761,21 @@ footer {
         gap: 12px;
     }
 
-    .risk-card {
+    .risk-card,
+    .management-card {
         min-width: 0;
         min-height: 120px;
         padding: 18px;
     }
 
-    .risk-card h3 {
+    .risk-card h3,
+    .management-card h3 {
         font-size: 16px;
         margin-bottom: 8px;
     }
 
-    .risk-card p {
+    .risk-card p,
+    .management-card p {
         font-size: 14px;
         line-height: 1.6;
     }
@@ -798,12 +801,9 @@ footer {
 }
 
 
-/* ========================================
-   13. SMALL MOBILE
-======================================== */
+/* 13. SMALL MOBILE */
 
 @media (max-width: 600px) {
-
     header {
         padding: 25px 15px;
     }
@@ -883,29 +883,35 @@ footer {
         padding: 16px 12px;
     }
 
-    .risks-layout {
+    .risks-layout,
+    .management-layout {
         column-gap: 8px;
         row-gap: 12px;
     }
 
-    .risks-title {
+    .risks-title,
+    .management-title {
         font-size: 18px;
     }
 
-    .risks-image {
+    .risks-image,
+    .management-image {
         padding: 5px;
     }
 
-    .risk-card {
+    .risk-card,
+    .management-card {
         min-height: 110px;
         padding: 15px;
     }
 
-    .risk-card h3 {
+    .risk-card h3,
+    .management-card h3 {
         font-size: 15px;
     }
 
-    .risk-card p {
+    .risk-card p,
+    .management-card p {
         font-size: 13px;
     }
 }
