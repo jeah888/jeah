@@ -1,5 +1,7 @@
 
-/* GENERAL PAGE STYLING */
+/* ========================================
+   GENERAL PAGE STYLING
+======================================== */
 
 * {
     margin: 0;
@@ -15,7 +17,9 @@ body {
 }
 
 
-/* HEADER */
+/* ========================================
+   HEADER
+======================================== */
 
 header {
     background-color: #FFFFFF;
@@ -36,7 +40,9 @@ header p {
 }
 
 
-/* NAVIGATION */
+/* ========================================
+   MAIN NAVIGATION
+======================================== */
 
 nav {
     margin-top: 15px;
@@ -50,19 +56,16 @@ nav a {
     padding: 8px 12px;
 }
 
-nav a:hover {
-    color: #FFFFFF;
-    background-color: #DB5F84;
-    border-radius: 20px;
-}
 
-
-/* MAIN CONTENT */
+/* ========================================
+   MAIN CONTENT
+======================================== */
 
 main {
-    max-width: 1000px;
+    width: 100%;
+    max-width: 1400px;
     margin: 40px auto;
-    padding: 0 25px;
+    padding: 0 35px;
 }
 
 section {
@@ -97,25 +100,9 @@ section li {
 }
 
 
-/* LINKS AND BUTTONS */
-
-section a {
-    display: inline-block;
-    background-color: #DB5F84;
-    color: #FFFFFF;
-    text-decoration: none;
-    padding: 10px 20px;
-    margin-top: 10px;
-    border-radius: 20px;
-    font-weight: bold;
-}
-
-section a:hover {
-    background-color: #F28AA1;
-}
-
-
-/* FOOTER */
+/* ========================================
+   FOOTER
+======================================== */
 
 footer {
     background-color: #FAD6D3;
@@ -126,23 +113,21 @@ footer {
 }
 
 
-/* WELCOME PAGE */
+/* ========================================
+   HERO / WELCOME SECTION
+======================================== */
 
 .hero {
     min-height: 550px;
-
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     gap: 50px;
-
     padding: 60px;
     background-color: #FFFFFF;
     background-image: none;
 }
-
-/* LEFT SIDE - TEXT */
 
 .hero-text {
     flex: 1;
@@ -167,8 +152,6 @@ footer {
     margin-bottom: 18px;
 }
 
-/* RIGHT SIDE - IMAGE */
-
 .hero-image {
     flex: 1;
     display: flex;
@@ -184,23 +167,29 @@ footer {
 }
 
 
-/* TOPIC NAVIGATION */
+/* ========================================
+   TOPIC CONTAINER
+======================================== */
 
 .topic-container {
-    max-width: 1100px;
+    width: 100%;
+    max-width: 1350px;
     margin: 40px auto;
-    padding: 20px;
+    padding: 10px;
 }
+
+
+/* ========================================
+   TOPIC NAVIGATION
+======================================== */
 
 .topic-nav {
     position: sticky;
     top: 0;
     z-index: 10;
-
     background-color: #FFFFFF;
     padding: 20px;
     text-align: center;
-
     border-bottom: 2px solid #FAD6D3;
 }
 
@@ -215,27 +204,23 @@ footer {
     display: inline-block;
     margin: 5px;
     padding: 10px 16px;
-
     background-color: #FAD6D3;
     color: #382B30;
-
     text-decoration: none;
     border-radius: 20px;
     transition: 0.3s;
 }
 
-.topic-nav a:hover {
-    background-color: #DB5F84;
-    color: #FFFFFF;
-}
 
-
-/* TOPIC DISPLAY */
+/* ========================================
+   TOPIC DISPLAY
+======================================== */
 
 .topic-display {
     background-color: #FFFFFF;
-    padding: 40px;
-    margin-top: 25px;
+    width: 100%;
+    padding: 30px;
+    margin-top: 20px;
     border-radius: 15px;
     min-height: 300px;
 }
@@ -249,179 +234,26 @@ footer {
     display: block;
 }
 
-
-/* HIDE THE INTRO WHEN A TOPIC IS SELECTED */
-
 .topic-container:has(.topic-content:target) .default-topic {
     display: none;
 }
 
 
-/* SELECTED TOPIC BUTTON */
-
-.topic-container:has(#definition:target) a[href="#definition"],
-.topic-container:has(#types:target) a[href="#types"],
-.topic-container:has(#reputation:target) a[href="#reputation"],
-.topic-container:has(#risks:target) a[href="#risks"],
-.topic-container:has(#management:target) a[href="#management"] {
-    background-color: #DB5F84;
-    color: #FFFFFF;
-}
-
-
-/* LEARNING OBJECTIVES */
-
-.objectives {
-    max-width: 850px;
-    margin: 50px auto;
-    padding: 40px;
-    background-color: #FFFFFF;
-    border-radius: 15px;
-}
-
-.objectives h2 {
-    color: #DB5F84;
-    margin-bottom: 15px;
-}
-
-.objectives p {
-    color: #382B30;
-    margin-bottom: 15px;
-}
-
-.objectives ul {
-    padding-left: 25px;
-    line-height: 2;
-}
-
-
-/* RESPONSIVE DESIGN */
-
-@media (max-width: 700px) {
-
-    .hero {
-        flex-direction: column;
-        padding: 35px 20px;
-        gap: 30px;
-    }
-
-    .hero-text {
-        text-align: center;
-    }
-
-    .hero-text p {
-        margin-left: auto;
-        margin-right: auto;
-    }
-}
-
-@media (max-width: 600px) {
-
-    header h1 {
-        font-size: 25px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
-
-    main {
-        padding: 0 15px;
-        margin: 25px auto;
-    }
-
-    section {
-        padding: 20px;
-    }
-
-    .topic-container {
-        padding: 10px;
-    }
-
-    .topic-nav {
-        padding: 12px 5px;
-    }
-
-    .topic-nav a {
-        font-size: 13px;
-        padding: 8px 12px;
-    }
-
-    .topic-display {
-        padding: 25px 18px;
-    }
-
-}
-
-
-/* TYPES OF DIGITAL FOOTPRINTS */
+/* ========================================
+   TYPES OF DIGITAL FOOTPRINTS
+======================================== */
 
 .type-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 45px;
     margin: 50px 0;
 }
 
 .type-text {
     flex: 1;
-}
-
-.type-text h3 {
-    color: #DB5F84;
-    margin-bottom: 15px;
-}
-
-.type-text p {
-    margin-bottom: 15px;
-}
-
-.type-text ul {
-    padding-left: 25px;
-}
-
-.type-image {
-    flex: 1;
-    min-height: 280px;
-    background-color: #FAD6D3;
-    border-radius: 15px;
-}
-
-/* SECOND ROW: IMAGE LEFT, TEXT RIGHT */
-
-.type-row.reverse {
-    flex-direction: row;
-}
-
-/* MOBILE LAYOUT */
-
-@media (max-width: 700px) {
-    .type-row,
-    .type-row.reverse {
-        flex-direction: column;
-    }
-
-    .type-image {
-        width: 100%;
-        min-height: 220px;
-    }
-}
-
-
-/* TYPES OF DIGITAL FOOTPRINTS */
-
-.type-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    margin: 50px 0;
-}
-
-.type-text {
-    flex: 1;
+    min-width: 0;
 }
 
 .type-text h3 {
@@ -440,7 +272,7 @@ footer {
 .type-image {
     flex: 1;
     min-width: 0;
-    height: 300px;
+    height: 320px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -457,29 +289,164 @@ footer {
     display: block;
 }
 
-/* SECOND ROW */
-
 .type-row.reverse {
     flex-direction: row;
 }
 
-/* MOBILE RESPONSIVENESS */
+
+/* ========================================
+   YOUR ONLINE REPUTATION
+======================================== */
+
+.reputation-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    grid-template-areas:
+        "top-left illustration top-right"
+        "bottom-left illustration bottom-right";
+
+    gap: 25px;
+    max-width: 1200px;
+    margin: 45px auto;
+    align-items: center;
+}
+
+.reputation-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E8C5CE;
+    border-radius: 18px;
+    padding: 25px;
+    min-height: 160px;
+    box-shadow: 0 4px 12px rgba(56, 43, 48, 0.05);
+}
+
+.reputation-card h3 {
+    color: #DB5F84;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.reputation-card p {
+    color: #382B30;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.top-left {
+    grid-area: top-left;
+}
+
+.top-right {
+    grid-area: top-right;
+}
+
+.bottom-left {
+    grid-area: bottom-left;
+}
+
+.bottom-right {
+    grid-area: bottom-right;
+}
+
+.reputation-image {
+    grid-area: illustration;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.reputation-image img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+}
 
 
+/* ========================================
+   OBJECTIVES
+======================================== */
 
-/* MOBILE RESPONSIVENESS - TYPES */
+.objectives {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+}
+
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 900px) {
+
+    .hero {
+        gap: 30px;
+        padding: 40px;
+    }
+
+    .hero-text h2 {
+        font-size: 34px;
+    }
+
+    .reputation-layout {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto;
+
+        grid-template-areas:
+            "illustration illustration"
+            "top-left top-right"
+            "bottom-left bottom-right";
+    }
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
 
 @media (max-width: 700px) {
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+        padding: 35px 20px;
+        gap: 30px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    /* Types of Digital Footprints */
+
     .type-row,
     .type-row.reverse {
         flex-direction: row;
-        gap: 15px;
+        gap: 12px;
         align-items: center;
-        margin: 35px 0;
+        margin: 30px 0;
     }
 
     .type-text {
-        flex: 1;
+        flex: 1.05;
         min-width: 0;
     }
 
@@ -499,100 +466,13 @@ footer {
     }
 
     .type-image {
-        flex: 1;
+        flex: 0.95;
         min-width: 0;
-        height: 180px;
+        height: 170px;
     }
-}
 
 
-
-/* ONLINE REPUTATION SECTION */
-
-.reputation-layout {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr 1fr;
-    grid-template-rows: 1fr 1fr;
-
-    grid-template-areas:
-        "top-left illustration top-right"
-        "bottom-left illustration bottom-right";
-
-    gap: 20px;
-    max-width: 1100px;
-    margin: 40px auto;
-    align-items: center;
-}
-
-/* INFORMATION CARDS */
-
-.reputation-card {
-    background-color: #FFFFFF;
-    border: 1px solid #E8C5CE;
-    border-radius: 18px;
-    padding: 22px;
-
-    min-height: 160px;
-
-    box-shadow: 0 4px 12px rgba(56, 43, 48, 0.05);
-}
-
-.reputation-card h3 {
-    color: #DB5F84;
-    font-size: 18px;
-    margin-bottom: 10px;
-}
-
-.reputation-card p {
-    color: #382B30;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-/* CARD POSITIONS */
-
-.top-left {
-    grid-area: top-left;
-}
-
-.top-right {
-    grid-area: top-right;
-}
-
-.bottom-left {
-    grid-area: bottom-left;
-}
-
-.bottom-right {
-    grid-area: bottom-right;
-}
-
-/* CENTER IMAGE */
-
-.reputation-image {
-    grid-area: illustration;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    width: 100%;
-    height: 100%;
-}
-
-.reputation-image img {
-    width: 100%;
-    max-width: 300px;
-    height: auto;
-    object-fit: contain;
-}
-
-/* RESPONSIVE LAYOUT */
-
-
-/* MOBILE RESPONSIVENESS - ONLINE REPUTATION */
-
-@media (max-width: 700px) {
+    /* Online Reputation */
 
     .reputation-layout {
         grid-template-columns: 1fr 1fr;
@@ -603,8 +483,8 @@ footer {
             "top-left top-right"
             "bottom-left bottom-right";
 
-        gap: 15px;
-        margin: 25px auto;
+        gap: 12px;
+        margin: 20px auto;
     }
 
     .reputation-image {
@@ -622,7 +502,7 @@ footer {
     .reputation-card {
         min-width: 0;
         min-height: 0;
-        padding: 14px;
+        padding: 12px;
     }
 
     .reputation-card h3 {
@@ -633,5 +513,53 @@ footer {
     .reputation-card p {
         font-size: 12px;
         line-height: 1.6;
+    }
+}
+
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        padding: 0 12px;
+        margin: 25px auto;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    .topic-container {
+        padding: 4px;
+    }
+
+    .topic-nav {
+        padding: 12px 5px;
+    }
+
+    .topic-nav a {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .topic-display {
+        padding: 15px 10px;
+    }
+
+    .objectives {
+        padding: 25px 18px;
+        margin: 30px auto;
     }
 }
