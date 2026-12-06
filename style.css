@@ -1,7 +1,4 @@
-
-/* ========================================
-   GENERAL SETTINGS
-======================================== */
+/* GENERAL SETTINGS */
 
 :root {
     --pink: #DB5F84;
@@ -67,11 +64,7 @@ section li {
     margin-bottom: 8px;
 }
 
-
-/* ========================================
-   HEADER AND NAVIGATION
-======================================== */
-
+/* HEADER AND NAVIGATION */
 header {
     background: var(--white);
     text-align: center;
@@ -126,11 +119,7 @@ nav a:active,
     color: var(--text);
 }
 
-
-/* ========================================
-   WELCOME PAGE
-======================================== */
-
+/* WELCOME PAGE */
 .hero {
     min-height: 550px;
     display: flex;
@@ -206,11 +195,7 @@ nav a:active,
     border-radius: 15px;
 }
 
-
-/* ========================================
-   LEARNING PAGE
-======================================== */
-
+/* LEARNING PAGE */
 .learning-page {
     width: 100%;
     max-width: 1600px;
@@ -280,12 +265,14 @@ nav a:active,
     display: none;
 }
 
-
-/* SECTION TITLE BOXES */
-
+/* SECTION TITLES */
 .default-topic > h2,
 .definition-text > h2,
-#types > h2 {
+#types > h2,
+#reputation > h2,
+.risks-title,
+.management-title,
+.references-title {
     color: var(--white);
     background: var(--border-pink);
     border: 1px solid var(--dark-pink);
@@ -294,11 +281,7 @@ nav a:active,
     text-align: center;
 }
 
-
-/* ========================================
-   IN-TEXT CITATIONS
-======================================== */
-
+/* CITATIONS */
 .citation {
     color: var(--pink);
     font-size: 12px;
@@ -308,11 +291,7 @@ nav a:active,
     font-weight: normal;
 }
 
-
-/* ========================================
-   DIGITAL FOOTPRINT DEFINITION
-======================================== */
-
+/* DIGITAL FOOTPRINT DEFINITION */
 .definition-image {
     width: 100%;
     display: flex;
@@ -346,11 +325,7 @@ nav a:active,
     margin-bottom: 15px;
 }
 
-
-/* ========================================
-   TYPES OF DIGITAL FOOTPRINTS
-======================================== */
-
+/* TYPES OF DIGITAL FOOTPRINTS */
 .type-row {
     display: flex;
     align-items: center;
@@ -397,22 +372,7 @@ nav a:active,
     object-position: center;
 }
 
-
-/* ========================================
-   ONLINE REPUTATION
-======================================== */
-
-#reputation > h2,
-.risks-title,
-.management-title {
-    color: var(--white);
-    background: var(--border-pink);
-    border: 1px solid var(--pink);
-    border-radius: 12px;
-    padding: 12px;
-    text-align: center;
-}
-
+/* ONLINE REPUTATION */
 .reputation-layout {
     display: grid;
     grid-template-columns: 1fr 1.2fr 1fr;
@@ -488,11 +448,7 @@ nav a:active,
     object-fit: contain;
 }
 
-
-/* ========================================
-   POSSIBLE RISKS AND MANAGEMENT TIPS
-======================================== */
-
+/* POSSIBLE RISKS AND MANAGEMENT TIPS */
 .risks-layout,
 .management-layout {
     width: 100%;
@@ -590,9 +546,7 @@ nav a:active,
     font-weight: normal;
 }
 
-
-/* MANAGEMENT TIPS LAYOUT */
-
+/* MANAGEMENT LAYOUT */
 .management-layout {
     grid-template-columns: 1.15fr 0.85fr;
 }
@@ -608,11 +562,7 @@ nav a:active,
     grid-row: 2;
 }
 
-
-/* ========================================
-   REFERENCES SECTION
-======================================== */
-
+/* REFERENCES */
 .references-section {
     width: 100%;
     margin: 35px auto 20px;
@@ -624,13 +574,10 @@ nav a:active,
 
 .references-title {
     width: 100%;
-    color: var(--white);
-    background: var(--border-pink);
-    border: 1px solid var(--pink);
+    border-color: var(--pink);
     border-radius: 10px;
     padding: 13px 18px;
     margin-bottom: 20px;
-    text-align: center;
 }
 
 .references-box {
@@ -666,11 +613,7 @@ nav a:active,
     color: var(--pink);
 }
 
-
-/* ========================================
-   FOOTER
-======================================== */
-
+/* FOOTER */
 footer {
     background: var(--light-pink);
     text-align: center;
@@ -680,11 +623,7 @@ footer {
     border-top: 1px solid var(--border-pink);
 }
 
-
-/* ========================================
-   TABLET RESPONSIVENESS
-======================================== */
-
+/* TABLET */
 @media (max-width: 900px) {
 
     .hero {
@@ -738,11 +677,7 @@ footer {
     }
 }
 
-
-/* ========================================
-   MOBILE RESPONSIVENESS
-======================================== */
-
+/* MOBILE */
 @media (max-width: 700px) {
 
     .hero {
@@ -948,11 +883,7 @@ footer {
     }
 }
 
-
-/* ========================================
-   SMALL MOBILE
-======================================== */
-
+/* SMALL MOBILE */
 @media (max-width: 600px) {
 
     header {
